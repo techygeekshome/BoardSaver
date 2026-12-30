@@ -9,10 +9,10 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/BoardSaver?label=version&color=4c9bff)](https://github.com/techygeekshome/BoardSaver/releases)
 [![Platform](https://img.shields.io/badge/browser-Chrome%20%7C%20Edge%20%7C%20Firefox-0078d4)](#%EF%B8%8F-download--install)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3fb950)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=boardsaver)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
-[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/board-saver/) · [License](#-license)
+[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/board-saver/?utm_source=github&utm_medium=referral&utm_campaign=boardsaver) · [License](#-license)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 Save every image on a Pinterest board in one go, at the best quality Pinterest has. Board Saver skips the duplicates for you and hands you everything in a single ZIP file.
 
-The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/board-saver/).
+The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/board-saver/?utm_source=github&utm_medium=referral&utm_campaign=boardsaver).
 
 ## 📸 Screenshots
 
@@ -100,13 +100,13 @@ Board Saver for Pinterest is free and always will be. If it saved you some time,
 
 ## 🐛 Support & contributing
 
-Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/BoardSaver/issues) or [get in touch](https://techygeekshome.info/contact/). Pull requests are welcome.
+Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/BoardSaver/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=boardsaver). Pull requests are welcome.
 
 ## 📄 License
 
 GPL-3.0. Free for everyone, including commercial use.
 
-Board Saver is an independent tool made by [TechyGeeksHome](https://techygeekshome.info). It is not affiliated with, endorsed by or connected to Pinterest. The images you save still belong to the people who made them.
+Board Saver is an independent tool made by [TechyGeeksHome](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=boardsaver). It is not affiliated with, endorsed by or connected to Pinterest. The images you save still belong to the people who made them.
 
 © 2026 TechyGeeksHome.
 
@@ -114,8 +114,8 @@ Board Saver is an independent tool made by [TechyGeeksHome](https://techygeeksho
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=boardsaver)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=boardsaver) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
