@@ -6,7 +6,7 @@
 #   BoardSaver-firefox.zip  Firefox package (Firefox manifest, files at the root)
 set -euo pipefail
 cd "$(dirname "$0")"
-FILES="background.js content.js results.css results.html results.js zip.js icons"
+FILES="links.js background.js content.js results.css results.html results.js zip.js icons"
 OUT=dist; TMP=$(mktemp -d)
 mkdir -p "$OUT"
 rm -f "$OUT"/BoardSaver*.zip
