@@ -94,6 +94,8 @@ The code in this repo is the Chromium version. `manifest.firefox.json` is the Fi
 
 Everything runs inside your browser. Board Saver only talks to Pinterest to read the board and fetch the images. It has no account, no analytics and sends nothing anywhere else. The only thing it stores is your filter settings, on your own computer.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 Board Saver for Pinterest is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.
